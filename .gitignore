@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+*.mp3
+*.wav
+*.ogg
+*.opus
+.tmp/
